@@ -1,6 +1,6 @@
 # Hi, I’m John Ruggles
 
-I spent 15 years responding to codes in EMS. Now I write them, too.
+I spent 15 years responding to codes in EMS. Now I write code instead.
 
 I’m an information specialist and trainer in Ohio with a B.S. in Information Technology from Southern New Hampshire University. I help families navigate special education and work with schools. A skill I use in both support work and software development is asking people to walk me through where they got stuck.
 
@@ -13,6 +13,6 @@ I’m an information specialist and trainer in Ohio with a B.S. in Information T
 
 ## In my home lab
 
-I use Pi-hole to manage DNS filtering by device and Cloudflare to make a radio scanner stream accessible from a browser. I’m especially interested in making technology easier to use for people with disabilities.
+I use Pi-hole to manage DNS filtering by device and Cloudflare to make a radio scanner stream accessible from a browser. I'm interested in improving our 911 communications and writing software for first responders. I’m especially interested in making technology easier to use for people with disabilities.
 
 [Email me](mailto:john@jruggles.com)
